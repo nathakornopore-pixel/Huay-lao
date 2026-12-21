@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
-  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v1.2.0/Setup_Nathakorn_Lao_Lottery_v1.2.0.exe",
-  "sha256": "cd4931b0516ccb5fbcbe6a6ba4fdbd196a32cbda0a719760fb10facdd0724160",
-  "file_name": "Setup_Nathakorn_Lao_Lottery_v1.2.0.exe",
-  "notes": "เพิ่มช่องที่ 6: ค้นหาและสรุปหวยดังตามเว็บหลายสำนักอัตโนมัติ พร้อมไฮไลต์เลขชนหลายเว็บและเทียบเลขตรงสถิติ",
-  "published_at": "2026-12-21T06:15:45Z",
+  "version": "2.1.0",
+  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.1.0/Setup_Nathakorn_Lao_Lottery_v2.1.0.exe",
+  "sha256": "b643fd4336589d05543619ba5157aa874a09d28ea0e6853e6278dedd4fbdacdd",
+  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.1.0.exe",
+  "notes": "v2.1.0: ฮานอยครบ 3 รอบ (พิเศษ·ปกติ·VIP พร้อมสถิติจริง), 4 วิธีคำนวณเสริม + เลขชนหลายสาย, ตรวจโพยย้อนหลังจริง 20 งวด (Walk-Forward Hit Tracker), บันทึกโพยเป็นรูปภาพ PNG, ซิงค์ผลอัตโนมัติเมื่อเปิดโปรแกรม และช่องทางติดต่อขอคีย์",
+  "published_at": "2026-12-21T09:51:33Z",
   "min_version": "1.0.0"
 }
