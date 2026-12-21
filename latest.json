@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v1.1.0/Setup_Nathakorn_Lao_Lottery_v1.1.0.exe",
-  "sha256": "ce707507073dc36c3978869b9a819d1a42e9776aabd5d2f8c907886b4e17abe5",
-  "file_name": "Setup_Nathakorn_Lao_Lottery_v1.1.0.exe",
-  "notes": "เพิ่มแผงสรุปเลขเด่น 5 ช่องใหญ่อ่านง่าย พร้อมปุ่มคัดลอกโพยสรุปในคลิกเดียว และเชื่อมต่อ Repo อัปเดต Huay-lao",
-  "published_at": "2026-12-21T05:51:47Z",
+  "version": "1.2.0",
+  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v1.2.0/Setup_Nathakorn_Lao_Lottery_v1.2.0.exe",
+  "sha256": "cd4931b0516ccb5fbcbe6a6ba4fdbd196a32cbda0a719760fb10facdd0724160",
+  "file_name": "Setup_Nathakorn_Lao_Lottery_v1.2.0.exe",
+  "notes": "เพิ่มช่องที่ 6: ค้นหาและสรุปหวยดังตามเว็บหลายสำนักอัตโนมัติ พร้อมไฮไลต์เลขชนหลายเว็บและเทียบเลขตรงสถิติ",
+  "published_at": "2026-12-21T06:15:45Z",
   "min_version": "1.0.0"
 }
