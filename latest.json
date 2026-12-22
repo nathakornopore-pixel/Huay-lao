@@ -1,9 +1,9 @@
 {
-  "version": "2.1.0",
-  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.1.0/Setup_Nathakorn_Lao_Lottery_v2.1.0.exe",
-  "sha256": "b643fd4336589d05543619ba5157aa874a09d28ea0e6853e6278dedd4fbdacdd",
-  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.1.0.exe",
-  "notes": "v2.1.0: ฮานอยครบ 3 รอบ (พิเศษ·ปกติ·VIP พร้อมสถิติจริง), 4 วิธีคำนวณเสริม + เลขชนหลายสาย, ตรวจโพยย้อนหลังจริง 20 งวด (Walk-Forward Hit Tracker), บันทึกโพยเป็นรูปภาพ PNG, ซิงค์ผลอัตโนมัติเมื่อเปิดโปรแกรม และช่องทางติดต่อขอคีย์",
-  "published_at": "2026-12-21T09:51:33Z",
+  "version": "2.3.0",
+  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.3.0/Setup_Nathakorn_Lao_Lottery_v2.3.0.exe",
+  "sha256": "cb0193363e50e584e65f4130ea052c5052e3d5d5f29ef04243c3ec7c82d872d0",
+  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.3.0.exe",
+  "notes": "v2.3.0: หน้าเมนูหลักแยกครบ 5 การ์ดหวย (ลาวพัฒนา · รัฐบาลไทย · ฮานอยพิเศษ 17:30 · ฮานอยปกติ 18:30 · ฮานอย VIP 19:30) + แถมฮานอยเฉพาะกิจ 16:30 (571 งวดจริง) ใช้ระบบ 7 ช่องสรุป (รวมช่องที่ 7 ยืนพื้น & Markov 100%) + 4 สูตรเสริม + ซิงค์ผลจริงอัตโนมัติเหมือนกันทุกหวย",
+  "published_at": "2026-12-22T02:17:37Z",
   "min_version": "1.0.0"
 }
