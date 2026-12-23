@@ -1,9 +1,9 @@
 {
-  "version": "2.5.1",
-  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.5.1/Setup_Nathakorn_Lao_Lottery_v2.5.1.exe",
-  "sha256": "351a285c5d95bd45a2812df00598fb7f2fe9b6f0ded63bd09dc7a2acc94a01dc",
-  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.5.1.exe",
-  "notes": "v2.5.1: แก้ปัญหา SSL CERTIFICATE_VERIFY_FAILED ตอนกดอัปเดตบนเครื่องลูกค้า (ฝังใบรับรองมาตรฐาน certifi ในตัว + โหมดสำรองผ่าน curl.exe ของ Windows พร้อมตรวจ SHA-256 และลิงก์ดาวน์โหลดตรง)",
-  "published_at": "2026-12-23T03:31:36Z",
+  "version": "2.6.0",
+  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.6.0/Setup_Nathakorn_Lao_Lottery_v2.6.0.exe",
+  "sha256": "cc9e948747281b964b0afd27b9aa8a23e8e262cd7ae34d3cf6240d551504dbc4",
+  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.6.0.exe",
+  "notes": "v2.6.0: เพิ่มแท็บ 🧠 AI หาสูตรเอง (Formula Hunter) ย้อนรอยค้นหาสมการอัตโนมัติ + แถบเทียบผลจริงย้อนหลัง 10 งวดทุกสูตร + AI ปรับน้ำหนักเรียนรู้เอง, แจ้งเตือนเวอร์ชันใหม่อัตโนมัติทันทีที่เปิดโปรแกรม พร้อมปุ่มอัปเดตทันที และรองรับชื่อผู้ใช้ Windows ภาษาไทย 100%",
+  "published_at": "2026-12-23T05:23:10Z",
   "min_version": "1.0.0"
 }
