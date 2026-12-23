@@ -1,9 +1,9 @@
 {
-  "version": "2.5.0",
-  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.5.0/Setup_Nathakorn_Lao_Lottery_v2.5.0.exe",
-  "sha256": "ea0d80c4d33b731f1c778fb282bca6dea903b220083070ba654f45e555a143e4",
-  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.5.0.exe",
-  "notes": "v2.5.0: แถบฟันธงคัดพิเศษ (โหวตชนจากทั้ง 8 ช่อง), ปุ่มส่งโพย+รูป PNG เข้ากลุ่ม Telegram/LINE OA ใน 1 คลิก, โหมดทดลองใช้ฟรี 3 วัน (ผูกเครื่องกันวนลองซ้ำ) + แถบเตือนก่อนคีย์หมดอายุ และแท็บสมุดจดโพย & คุมงบรายเดือนตรวจผลอัตโนมัติ",
-  "published_at": "2026-12-23T03:16:43Z",
+  "version": "2.5.1",
+  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.5.1/Setup_Nathakorn_Lao_Lottery_v2.5.1.exe",
+  "sha256": "351a285c5d95bd45a2812df00598fb7f2fe9b6f0ded63bd09dc7a2acc94a01dc",
+  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.5.1.exe",
+  "notes": "v2.5.1: แก้ปัญหา SSL CERTIFICATE_VERIFY_FAILED ตอนกดอัปเดตบนเครื่องลูกค้า (ฝังใบรับรองมาตรฐาน certifi ในตัว + โหมดสำรองผ่าน curl.exe ของ Windows พร้อมตรวจ SHA-256 และลิงก์ดาวน์โหลดตรง)",
+  "published_at": "2026-12-23T03:31:36Z",
   "min_version": "1.0.0"
 }
