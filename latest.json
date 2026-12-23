@@ -1,9 +1,9 @@
 {
-  "version": "2.6.0",
-  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.6.0/Setup_Nathakorn_Lao_Lottery_v2.6.0.exe",
-  "sha256": "cc9e948747281b964b0afd27b9aa8a23e8e262cd7ae34d3cf6240d551504dbc4",
-  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.6.0.exe",
-  "notes": "v2.6.0: เพิ่มแท็บ 🧠 AI หาสูตรเอง (Formula Hunter) ย้อนรอยค้นหาสมการอัตโนมัติ + แถบเทียบผลจริงย้อนหลัง 10 งวดทุกสูตร + AI ปรับน้ำหนักเรียนรู้เอง, แจ้งเตือนเวอร์ชันใหม่อัตโนมัติทันทีที่เปิดโปรแกรม พร้อมปุ่มอัปเดตทันที และรองรับชื่อผู้ใช้ Windows ภาษาไทย 100%",
-  "published_at": "2026-12-23T05:23:10Z",
+  "version": "2.7.0",
+  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.7.0/Setup_Nathakorn_Lao_Lottery_v2.7.0.exe",
+  "sha256": "07fd949f8409de7b4ae9cce3c2304acb79d5e228cdef6fbd2744aca17ddf851a",
+  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.7.0.exe",
+  "notes": "v2.7.0: เพิ่มป๊อบอัพรวมสถิติที่โปรแกรมคำนวณถูก (🏆 สถิติที่คำนวณถูก) แยกไฮไลต์สีตามช่องพร้อมวันที่ถูก ครบทุกช่อง (⭐ ฟันธง, ช่อง 1–5, ช่อง 7 ยืนพื้น/Markov, ช่อง 8 เน้นล่าง, 🧠 AI หาสูตรเอง) พร้อมตัวกรองช่อง/ช่วงงวด และปุ่มย้อนดูงวดนั้นทันที",
+  "published_at": "2026-12-23T09:16:43Z",
   "min_version": "1.0.0"
 }
