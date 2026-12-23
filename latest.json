@@ -1,9 +1,9 @@
 {
-  "version": "2.4.0",
-  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.4.0/Setup_Nathakorn_Lao_Lottery_v2.4.0.exe",
-  "sha256": "6a53fe230c94bf8fc7480884259435f2bc4e04651e8c2b72727ea9ef9051072a",
-  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.4.0.exe",
-  "notes": "v2.4.0: เพิ่มช่องที่ 8 สูตรเน้นเลขล่างเฉพาะทาง (Bottom-2 Specialist: โมเมนตัมระยะสั้น + ผลต่าง/ผลรวม CarryFlow + ข้ามหลัก + คู่กันกลับ) พร้อมตารางเปรียบเทียบผลย้อนหลังจริง 100 งวดล่าสุด (Walk-Forward) ครบทุกหวย (ลาว · ไทย · ฮานอย 4 รอบ) และรวมลงรูปโพย PNG",
-  "published_at": "2026-12-23T03:03:13Z",
+  "version": "2.5.0",
+  "download_url": "https://github.com/nathakornopore-pixel/Huay-lao/releases/download/v2.5.0/Setup_Nathakorn_Lao_Lottery_v2.5.0.exe",
+  "sha256": "ea0d80c4d33b731f1c778fb282bca6dea903b220083070ba654f45e555a143e4",
+  "file_name": "Setup_Nathakorn_Lao_Lottery_v2.5.0.exe",
+  "notes": "v2.5.0: แถบฟันธงคัดพิเศษ (โหวตชนจากทั้ง 8 ช่อง), ปุ่มส่งโพย+รูป PNG เข้ากลุ่ม Telegram/LINE OA ใน 1 คลิก, โหมดทดลองใช้ฟรี 3 วัน (ผูกเครื่องกันวนลองซ้ำ) + แถบเตือนก่อนคีย์หมดอายุ และแท็บสมุดจดโพย & คุมงบรายเดือนตรวจผลอัตโนมัติ",
+  "published_at": "2026-12-23T03:16:43Z",
   "min_version": "1.0.0"
 }
